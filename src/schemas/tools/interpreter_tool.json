@@ -1,0 +1,17 @@
+{
+    "type": "function",
+    "function": {
+        "name": "execute_python_code",
+        "description": "Executes Python code in a sandboxed environment and returns the stdout.",
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "code": {
+                    "type": "string",
+                    "description": "The Python code to execute. MUST print the final result."
+                }
+            },
+            "required": ["code"]
+        }
+    }
+}
